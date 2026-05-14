@@ -1,0 +1,55 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background Frame Circle (Green/Teal Gradient feel) -->
+    <path
+        android:pathData="M54,20c-15.5,0 -28.9,10.2 -33.1,24.2"
+        android:strokeColor="#388E3C"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M86.5,54c0,-17.9 -14.6,-32.5 -32.5,-32.5"
+        android:strokeColor="#00ACC1"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+
+    <!-- Hand (Deep Blue) -->
+    <path
+        android:fillColor="#004D7A"
+        android:pathData="M26,55c2,18 20,28 40,26c15,-1.5 22,-8 22,-8s-10,5 -20,6c-20,2 -35,-10 -35,-15c0,-4 3,-10 3,-10s-5,5 -10,1z" />
+
+    <!-- Person Figure / Head (Green) -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M54,34m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+
+    <!-- Figure Body / Central Leaf (Green) -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M54,42c-5,0 -10,10 -10,20c0,10 10,15 10,15s10,-5 10,-15c0,-10 -5,-20 -10,-20z" />
+
+    <!-- Side Leaves (Light Green) -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M58,62c4,-2 18,-2 22,12c0,0 -8,5 -18,0c-4,-2 -4,-12 -4,-12z" />
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M65,52c3,-3 15,-10 18,5c0,0 -8,8 -15,5c-3,-1.5 -3,-10 -3,-10z" />
+
+    <!-- Medical Cross (Green) -->
+    <path
+        android:fillColor="#388E3C"
+        android:pathData="M78,28h6v-6h4v6h6v4h-6v6h-4v-6h-6z" />
+
+    <!-- Heartbeat / Pulse Line (White) -->
+    <path
+        android:pathData="M79,30h3l1.5,-3l2,6l1.5,-3h3"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="0.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+</vector>

@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">Arogya-Nidhi</string>
+    <string name="home">Home</string>
+    <string name="eligibility">Eligibility</string>
+    <string name="hospitals">Hospitals</string>
+    <string name="logout">Logout</string>
+    <string name="quick_options">Quick Options</string>
+    <string name="check_eligibility">Check Eligibility</string>
+    <string name="nearby_hospitals">Nearby Hospitals</string>
+    <string name="profile_settings">Profile Settings</string>
+    <string name="display_name">Display Name</string>
+    <string name="email_id">Email ID</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="other">Other</string>
+    <string name="save_profile">Save &amp; Update Profile</string>
+    <string name="username_email">Username or Email</string>
+    <string name="password">Password</string>
+    <string name="forgot_password_q">Forgot Password?</string>
+    <string name="login">LOGIN</string>
+    <string name="no_account">Don\'t have an account? </string>
+    <string name="register">Register</string>
+    <string name="create_account">Create Account</string>
+    <string name="username">Username</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="register_btn">REGISTER</string>
+    <string name="back_to_login">Back to Login</string>
+    <string name="forgot_password">Forgot Password</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="verify_email">VERIFY EMAIL</string>
+    <string name="new_password">New Password</string>
+    <string name="confirm_new_password">Confirm New Password</string>
+    <string name="update_password">UPDATE PASSWORD</string>
+    <string name="welcome">Welcome, %1$s</string>
+    <string name="question_step">Question %1$d of 5</string>
+    <string name="q_income">What is your family\'s annual income?</string>
+    <string name="q_bpl">Do you have a BPL card?</string>
+    <string name="yes_bpl">Yes, I have a BPL card</string>
+    <string name="q_occupation">What is your primary occupation?</string>
+    <string name="q_family_size">How many members are in your family?</string>
+    <string name="q_disability">Does anyone in your family have a disability?</string>
+    <string name="yes_disability">Yes, Disability status applies</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="eligible_schemes">Eligible Schemes</string>
+    <string name="no_schemes">No schemes found.</string>
+    <string name="search_district">Search by District</string>
+    <string name="open_maps">Open in Google Maps</string>
+    <string name="district_label">District: %1$s</string>
+    <string name="contact_label">Contact: %1$s</string>
+    <string name="language">Language</string>
+    <string name="select_language">Select Language</string>
+    <string name="annual_income_label">Annual Income (₹)</string>
+    <string name="family_size_label">Family Size</string>
+    <string name="required_documents">Required Documents:</string>
+    <string name="occ_farmer">Farmer</string>
+    <string name="occ_construction">Construction</string>
+    <string name="occ_laborer">Laborer</string>
+    <string name="occ_self_employed">Self-Employed</string>
+    <string name="occ_other">Other</string>
+
+    <!-- Schemes -->
+    <string name="scheme_pmjay_name">Ayushman Bharat (PM-JAY)</string>
+    <string name="scheme_pmjay_desc">Provides health cover of Rs. 5 lakhs per family per year for secondary and tertiary care hospitalization.</string>
+    <string name="scheme_jssk_name">Janani Shishu Suraksha Karyakram</string>
+    <string name="scheme_jssk_desc">Provides completely free and cashless services to pregnant women including normal deliveries and caesarean operations.</string>
+    <string name="scheme_ran_name">Rashtriya Arogya Nidhi (RAN)</string>
+    <string name="scheme_ran_desc">Financial assistance to patients living below poverty line who are suffering from major life-threatening diseases.</string>
+    <string name="scheme_disability_name">Divyangjan Health Support</string>
+    <string name="scheme_disability_desc">Specialized medical equipment and health insurance for persons with disabilities.</string>
+    <string name="scheme_worker_name">Building &amp; Construction Workers Welfare</string>
+    <string name="scheme_worker_desc">Medical assistance for registered construction workers and their families.</string>
+
+    <!-- Documents -->
+    <string name="doc_aadhar">Aadhar Card</string>
+    <string name="doc_ration">Ration Card</string>
+    <string name="doc_bpl">BPL Certificate</string>
+    <string name="doc_income">Income Certificate</string>
+    <string name="doc_anc">ANC Registration Card</string>
+    <string name="doc_medical">Medical Report</string>
+    <string name="doc_disability">Disability Certificate</string>
+    <string name="doc_worker_id">Worker ID Card</string>
+    <string name="doc_employer">Employer Certificate</string>
+
+    <!-- Hospitals -->
+    <string name="hosp_apollo">Apollo Hospital</string>
+    <string name="hosp_fortis">Fortis Healthcare</string>
+    <string name="hosp_max">Max Super Speciality</string>
+    <string name="hosp_district">District General Hospital</string>
+    <string name="hosp_charity">City Charity Trust</string>
+    <string name="hosp_maternity">Maternity Care Center</string>
+
+    <!-- Districts -->
+    <string name="dist_central">Central</string>
+    <string name="dist_north">North</string>
+    <string name="dist_east">East</string>
+    <string name="dist_west">West</string>
+    <string name="dist_south">South</string>
+
+    <!-- Addresses -->
+    <string name="addr_apollo">21 Greams Lane</string>
+    <string name="addr_fortis">A-Block, Shalimar Bagh</string>
+    <string name="addr_max">Patparganj</string>
+    <string name="addr_district">Main Market Road</string>
+    <string name="addr_charity">Ring Road</string>
+    <string name="addr_maternity">Civil Lines</string>
+</resources>

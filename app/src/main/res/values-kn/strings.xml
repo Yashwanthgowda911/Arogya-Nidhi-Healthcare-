@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">ಆರೋಗ್ಯ-ನಿಧಿ</string>
+    <string name="home">ಮುಖಪುಟ</string>
+    <string name="eligibility">ಅರ್ಹತೆ</string>
+    <string name="hospitals">ಆಸ್ಪತ್ರೆಗಳು</string>
+    <string name="logout">ನಿರ್ಗಮನ</string>
+    <string name="quick_options">ತ್ವರಿತ ಆಯ್ಕೆಗಳು</string>
+    <string name="check_eligibility">ಅರ್ಹತೆಯನ್ನು ಪರಿಶೀಲಿಸಿ</string>
+    <string name="nearby_hospitals">ಹತ್ತಿರದ ಆಸ್ಪತ್ರೆಗಳು</string>
+    <string name="profile_settings">ಪ್ರೊಫೈಲ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+    <string name="display_name">ಪ್ರದರ್ಶನದ ಹೆಸರು</string>
+    <string name="email_id">ಇಮೇಲ್ ಐಡಿ</string>
+    <string name="phone_number">ದೂರವಾಣಿ ಸಂಖ್ಯೆ</string>
+    <string name="gender">ಲಿಂಗ</string>
+    <string name="male">ಪುರುಷ</string>
+    <string name="female">ಮಹಿಳೆ</string>
+    <string name="other">ಇತರ</string>
+    <string name="save_profile">ಪ್ರೊಫೈಲ್ ಉಳಿಸಿ ಮತ್ತು ನವೀಕರಿಸಿ</string>
+    <string name="username_email">ಬಳಕೆದಾರ ಹೆಸರು ಅಥವಾ ಇಮೇಲ್</string>
+    <string name="password">ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="forgot_password_q">ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರುವಿರಾ?</string>
+    <string name="login">ಲಾಗಿನ್</string>
+    <string name="no_account">ಖಾತೆಯನ್ನು ಹೊಂದಿಲ್ಲವೇ? </string>
+    <string name="register">ನೋಂದಾಯಿಸಿ</string>
+    <string name="create_account">ಖಾತೆಯನ್ನು ರಚಿಸಿ</string>
+    <string name="username">ಬಳಕೆದಾರ ಹೆಸರು</string>
+    <string name="confirm_password">ಪಾಸ್‌ವರ್ಡ್ ಖಚಿತಪಡಿಸಿ</string>
+    <string name="register_btn">ನೋಂದಾಯಿಸಿ</string>
+    <string name="back_to_login">ಲಾಗಿನ್‌ಗೆ ಹಿಂತಿರುಗಿ</string>
+    <string name="forgot_password">ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿದೆ</string>
+    <string name="reset_password">ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸಿ</string>
+    <string name="verify_email">ಇಮೇಲ್ ಪರಿಶೀಲಿಸಿ</string>
+    <string name="new_password">ಹೊಸ ಪಾಸ್‌ವರ್ಡ್</string>
+    <string name="confirm_new_password">ಹೊಸ ಪಾಸ್‌ವರ್ಡ್ ಖಚಿತಪಡಿಸಿ</string>
+    <string name="update_password">ಪಾಸ್‌ವರ್ಡ್ ನವೀಕರಿಸಿ</string>
+    <string name="welcome">ಸ್ವಾಗತ, %1$s</string>
+    <string name="question_step">ಪ್ರಶ್ನೆ 5 ರಲ್ಲಿ %1$d</string>
+    <string name="q_income">ನಿಮ್ಮ ಕುಟುಂಬದ ವಾರ್ಷಿಕ ಆದಾಯ ಎಷ್ಟು?</string>
+    <string name="q_bpl">ನೀವು ಬಿಪಿಎಲ್ ಕಾರ್ಡ್ ಹೊಂದಿದ್ದೀರಾ?</string>
+    <string name="yes_bpl">ಹೌದು, ನಾನು ಬಿಪಿಎಲ್ ಕಾರ್ಡ್ ಹೊಂದಿದ್ದೇನೆ</string>
+    <string name="q_occupation">ನಿಮ್ಮ ಪ್ರಾಥಮಿಕ ಉದ್ಯೋಗ ಏನು?</string>
+    <string name="q_family_size">ನಿಮ್ಮ ಕುಟುಂಬದಲ್ಲಿ ಎಷ್ಟು ಸದಸ್ಯರಿದ್ದಾರೆ?</string>
+    <string name="q_disability">ನಿಮ್ಮ ಕುಟುಂಬದಲ್ಲಿ ಯಾರಿಗಾದರೂ ಅಂಗವೈಕಲ್ಯವಿದೆಯೇ?</string>
+    <string name="yes_disability">ಹೌದು, ಅಂಗವೈಕಲ್ಯ ಸ್ಥಿತಿ ಅನ್ವಯಿಸುತ್ತದೆ</string>
+    <string name="previous">ಹಿಂದಿನ</string>
+    <string name="next">ಮುಂದಿನ</string>
+    <string name="eligible_schemes">ಅರ್ಹ ಯೋಜನೆಗಳು</string>
+    <string name="no_schemes">ಯಾವುದೇ ಯೋಜನೆಗಳು ಕಂಡುಬಂದಿಲ್ಲ.</string>
+    <string name="search_district">ಜಿಲ್ಲೆಯ ಮೂಲಕ ಹುಡುಕಿ</string>
+    <string name="open_maps">ಗೂಗಲ್ ಮ್ಯಾಪ್ಸ್‌ನಲ್ಲಿ ತೆರೆಯಿರಿ</string>
+    <string name="district_label">ಜಿಲ್ಲೆ: %1$s</string>
+    <string name="contact_label">ಸಂಪರ್ಕ: %1$s</string>
+    <string name="language">ಭಾಷೆ</string>
+    <string name="select_language">ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="annual_income_label">ವಾರ್ಷಿಕ ಆದಾಯ (₹)</string>
+    <string name="family_size_label">ಕುಟುಂಬದ ಗಾತ್ರ</string>
+    <string name="required_documents">ಅಗತ್ಯ ದಾಖಲೆಗಳು:</string>
+    <string name="occ_farmer">ರೈತ</string>
+    <string name="occ_construction">ನಿರ್ಮಾಣ</string>
+    <string name="occ_laborer">ಕಾರ್ಮಿಕ</string>
+    <string name="occ_self_employed">ಸ್ವಯಂ ಉದ್ಯೋಗಿ</string>
+    <string name="occ_other">ಇತರ</string>
+
+    <!-- Schemes -->
+    <string name="scheme_pmjay_name">ಆಯುಷ್ಮಾನ್ ಭಾರತ್ (PM-JAY)</string>
+    <string name="scheme_pmjay_desc">ಮಾಧ್ಯಮಿಕ ಮತ್ತು ತೃತೀಯ ಹಂತದ ಆಸ್ಪತ್ರೆ ದಾಖಲಾತಿಗಾಗಿ ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ ವರ್ಷಕ್ಕೆ 5 ಲಕ್ಷ ರೂ.ಗಳ ಆರೋಗ್ಯ ರಕ್ಷಣೆಯನ್ನು ಒದಗಿಸುತ್ತದೆ.</string>
+    <string name="scheme_jssk_name">ಜನನಿ ಶಿಶು ಸುರಕ್ಷಾ ಕಾರ್ಯಕ್ರಮ</string>
+    <string name="scheme_jssk_desc">ಗರ್ಭಿಣಿಯರಿಗೆ ಸಾಮಾನ್ಯ ಹೆರಿಗೆ ಮತ್ತು ಸಿಸೇರಿಯನ್ ಕಾರ್ಯಾಚರಣೆಗಳೂ ಸೇರಿದಂತೆ ಸಂಪೂರ್ಣ ಉಚಿತ ಮತ್ತು ನಗದುರಹಿತ ಸೇವೆಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ.</string>
+    <string name="scheme_ran_name">ರಾಷ್ಟ್ರೀಯ ಆರೋಗ್ಯ ನಿಧಿ (RAN)</string>
+    <string name="scheme_ran_desc">ಮಾರಣಾಂತಿಕ ಕಾಯಿಲೆಗಳಿಂದ ಬಳಲುತ್ತಿರುವ ಬಡತನ ರೇಖೆಗಿಂತ ಕೆಳಗಿರುವ ರೋಗಿಗಳಿಗೆ ಆರ್ಥಿಕ ನೆರವು ನೀಡುತ್ತದೆ.</string>
+    <string name="scheme_disability_name">ದಿವ್ಯಾಂಗಜನ ಆರೋಗ್ಯ ಬೆಂಬಲ</string>
+    <string name="scheme_disability_desc">ವಿಕಲಚೇತನರಿಗೆ ವಿಶೇಷ ವೈದ್ಯಕೀಯ ಉಪಕರಣಗಳು ಮತ್ತು ಆರೋಗ್ಯ ವಿಮೆಯನ್ನು ಒದಗಿಸುತ್ತದೆ.</string>
+    <string name="scheme_worker_name">ಕಟ್ಟಡ ಮತ್ತು ನಿರ್ಮಾಣ ಕಾರ್ಮಿಕರ ಕಲ್ಯಾಣ</string>
+    <string name="scheme_worker_desc">ನೋಂದಾಯಿತ ನಿರ್ಮಾಣ ಕಾರ್ಮಿಕರು ಮತ್ತು ಅವರ ಕುಟುಂಬಗಳಿಗೆ ವೈದ್ಯಕೀಯ ಸಹಾಯ ನೀಡುತ್ತದೆ.</string>
+
+    <!-- Documents -->
+    <string name="doc_aadhar">ಆಧಾರ್ ಕಾರ್ಡ್</string>
+    <string name="doc_ration">ರೇಷನ್ ಕಾರ್ಡ್</string>
+    <string name="doc_bpl">ಬಿಪಿಎಲ್ ಪ್ರಮಾಣಪತ್ರ</string>
+    <string name="doc_income">ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ</string>
+    <string name="doc_anc">ಎಎನ್ ಸಿ ನೋಂದಣಿ ಕಾರ್ಡ್</string>
+    <string name="doc_medical">ವೈದ್ಯಕೀಯ ವರದಿ</string>
+    <string name="doc_disability">ಅಂಗವೈಕಲ್ಯ ಪ್ರಮಾಣಪತ್ರ</string>
+    <string name="doc_worker_id">ಕಾರ್ಮಿಕ ಗುರುತಿನ ಚೀಟಿ</string>
+    <string name="doc_employer">ಉದ್ಯೋಗದಾತರ ಪ್ರಮಾಣಪತ್ರ</string>
+
+    <!-- Hospitals -->
+    <string name="hosp_apollo">ಅಪೊಲೊ ಆಸ್ಪತ್ರೆ</string>
+    <string name="hosp_fortis">ಫೋರ್ಟಿಸ್ ಹೆಲ್ತ್‌ಕೇರ್</string>
+    <string name="hosp_max">ಮ್ಯಾಕ್ಸ್ ಸೂಪರ್ ಸ್ಪೆಷಾಲಿಟಿ</string>
+    <string name="hosp_district">ಜಿಲ್ಲಾ ಸಾರ್ವಜನಿಕ ಆಸ್ಪತ್ರೆ</string>
+    <string name="hosp_charity">ಸಿಟಿ ಚಾರಿಟಿ ಟ್ರಸ್ಟ್</string>
+    <string name="hosp_maternity">ಪ್ರಸೂತಿ ಆರೈಕೆ ಕೇಂದ್ರ</string>
+
+    <!-- Districts -->
+    <string name="dist_central">ಕೇಂದ್ರ</string>
+    <string name="dist_north">ಉತ್ತರ</string>
+    <string name="dist_east">ಪೂರ್ವ</string>
+    <string name="dist_west">ಪಶ್ಚಿಮ</string>
+    <string name="dist_south">ದಕ್ಷಿಣ</string>
+
+    <!-- Addresses -->
+    <string name="addr_apollo">21 ಗ್ರೀಮ್ಸ್ ಲೇನ್</string>
+    <string name="addr_fortis">ಎ-ಬ್ಲಾಕ್, ಶಾಲಿಮಾರ್ ಬಾಗ್</string>
+    <string name="addr_max">ಪತ್ಪರ್ಗಂಜ್</string>
+    <string name="addr_district">ಮೇನ್ ಮಾರ್ಕೆಟ್ ರಸ್ತೆ</string>
+    <string name="addr_charity">ರಿಂಗ್ ರಸ್ತೆ</string>
+    <string name="addr_maternity">ಸಿವಿಲ್ ಲೈನ್ಸ್</string>
+</resources>

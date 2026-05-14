@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">ಆರೋಗ್ಯ-ನಿಧಿ</string>
+    <string name="home">होम</string>
+    <string name="eligibility">पात्रता</string>
+    <string name="hospitals">अस्पताल</string>
+    <string name="logout">लॉगआउट</string>
+    <string name="quick_options">त्वरित विकल्प</string>
+    <string name="check_eligibility">पात्रता की जांच करें</string>
+    <string name="nearby_hospitals">नज़दीकी अस्पताल</string>
+    <string name="profile_settings">प्रोफ़ाइल सेटिंग्स</string>
+    <string name="display_name">प्रदर्शन नाम</string>
+    <string name="email_id">ईमेल आईडी</string>
+    <string name="phone_number">फ़ोन नंबर</string>
+    <string name="gender">लिंग</string>
+    <string name="male">पुरुष</string>
+    <string name="female">महिला</string>
+    <string name="other">अन्य</string>
+    <string name="save_profile">प्रोफ़ाइल सहेजें और अपडेट करें</string>
+    <string name="username_email">यूजरनेम या ईमेल</string>
+    <string name="password">पासवर्ड</string>
+    <string name="forgot_password_q">पासवर्ड भूल गए?</string>
+    <string name="login">लॉगिन</string>
+    <string name="no_account">खाता नहीं है? </string>
+    <string name="register">पंजीकरण करें</string>
+    <string name="create_account">खाता बनाएं</string>
+    <string name="username">यूजरनेम</string>
+    <string name="confirm_password">पासवर्ड की पुष्टि करें</string>
+    <string name="register_btn">पंजीकरण</string>
+    <string name="back_to_login">लॉगिन पर वापस जाएं</string>
+    <string name="forgot_password">पासवर्ड भूल गए</string>
+    <string name="reset_password">पासवर्ड रीसेट करें</string>
+    <string name="verify_email">ईमेल सत्यापित करें</string>
+    <string name="new_password">नया पासवर्ड</string>
+    <string name="confirm_new_password">नए पासवर्ड की पुष्टि करें</string>
+    <string name="update_password">पासवर्ड अपडेट करें</string>
+    <string name="welcome">स्वागत है, %1$s</string>
+    <string name="question_step">प्रश्न 5 में से %1$d</string>
+    <string name="q_income">आपके परिवार की वार्षिक आय क्या है?</string>
+    <string name="q_bpl">क्या आपके पास बीपीएल कार्ड है?</string>
+    <string name="yes_bpl">हां, मेरे पास बीपीएल कार्ड है</string>
+    <string name="q_occupation">आपका मुख्य व्यवसाय क्या है?</string>
+    <string name="q_family_size">आपके परिवार में कितने सदस्य हैं?</string>
+    <string name="q_disability">क्या आपके परिवार में किसी को विकलांगता है?</string>
+    <string name="yes_disability">हां, विकलांगता स्थिति लागू होती है</string>
+    <string name="previous">पिछला</string>
+    <string name="next">अगला</string>
+    <string name="eligible_schemes">पात्र योजनाएं</string>
+    <string name="no_schemes">कोई योजना नहीं मिली।</string>
+    <string name="search_district">जिले द्वारा खोजें</string>
+    <string name="open_maps">गूगल मैप्स में खोलें</string>
+    <string name="district_label">जिला: %1$s</string>
+    <string name="contact_label">संपर्क: %1$s</string>
+    <string name="language">भाषा</string>
+    <string name="select_language">भाषा चुनें</string>
+    <string name="annual_income_label">वार्षिक आय (₹)</string>
+    <string name="family_size_label">परिवार का आकार</string>
+    <string name="required_documents">आवश्यक दस्तावेज़:</string>
+    <string name="occ_farmer">किसान</string>
+    <string name="occ_construction">निर्माण</string>
+    <string name="occ_laborer">मज़दूर</string>
+    <string name="occ_self_employed">स्व-रोजगार</string>
+    <string name="occ_other">अन्य</string>
+
+    <!-- Schemes -->
+    <string name="scheme_pmjay_name">आयुष्मान भारत (PM-JAY)</string>
+    <string name="scheme_pmjay_desc">माध्यमिक और तृतीयक देखभाल अस्पताल में भर्ती के लिए प्रति परिवार प्रति वर्ष 5 लाख रुपये का स्वास्थ्य कवर प्रदान करता है।</string>
+    <string name="scheme_jssk_name">जननी शिशु सुरक्षा कार्यक्रम</string>
+    <string name="scheme_jssk_desc">गर्भवती महिलाओं को सामान्य प्रसव और सिजेरियन ऑपरेशन सहित पूरी तरह से मुफ्त और कैशलेस सेवाएं प्रदान करता है।</string>
+    <string name="scheme_ran_name">राष्ट्रीय आरोग्य निधि (RAN)</string>
+    <string name="scheme_ran_desc">गरीबी रेखा से नीचे रहने वाले उन रोगियों को वित्तीय सहायता जो प्रमुख जीवन-धमकाने वाली बीमारियों से पीड़ित हैं।</string>
+    <string name="scheme_disability_name">दिव्यांगजन स्वास्थ्य सहायता</string>
+    <string name="scheme_disability_desc">विकलांग व्यक्तियों के लिए विशेष चिकित्सा उपकरण और स्वास्थ्य बीमा।</string>
+    <string name="scheme_worker_name">भवन एवं निर्माण श्रमिक कल्याण</string>
+    <string name="scheme_worker_desc">पंजीकृत निर्माण श्रमिकों और उनके परिवारों के लिए चिकित्सा सहायता।</string>
+
+    <!-- Documents -->
+    <string name="doc_aadhar">आधार कार्ड</string>
+    <string name="doc_ration">राशन कार्ड</string>
+    <string name="doc_bpl">बीपीएल प्रमाण पत्र</string>
+    <string name="doc_income">आय प्रमाण पत्र</string>
+    <string name="doc_anc">एएनसी पंजीकरण कार्ड</string>
+    <string name="doc_medical">चिकित्सा रिपोर्ट</string>
+    <string name="doc_disability">विकलांगता प्रमाण पत्र</string>
+    <string name="doc_worker_id">श्रमिक आईडी कार्ड</string>
+    <string name="doc_employer">नियोक्ता प्रमाण पत्र</string>
+
+    <!-- Hospitals -->
+    <string name="hosp_apollo">अपोलो अस्पताल</string>
+    <string name="hosp_fortis">फोर्टिस हेल्थकेयर</string>
+    <string name="hosp_max">मैक्स सुपर स्पेशियलिटी</string>
+    <string name="hosp_district">जिला सामान्य अस्पताल</string>
+    <string name="hosp_charity">सिटी चैरिटी ट्रस्ट</string>
+    <string name="hosp_maternity">मातृत्व देखभाल केंद्र</string>
+
+    <!-- Districts -->
+    <string name="dist_central">मध्य</string>
+    <string name="dist_north">उत्तर</string>
+    <string name="dist_east">पूर्व</string>
+    <string name="dist_west">पश्चिम</string>
+    <string name="dist_south">दक्षिण</string>
+
+    <!-- Addresses -->
+    <string name="addr_apollo">21 ग्रीम्स लेन</string>
+    <string name="addr_fortis">ए-ब्लॉक, शालीमार बाग</string>
+    <string name="addr_max">पटपड़गंज</string>
+    <string name="addr_district">मेन मार्केट रोड</string>
+    <string name="addr_charity">रिंग रोड</string>
+    <string name="addr_maternity">सिविल लाइन्स</string>
+</resources>
